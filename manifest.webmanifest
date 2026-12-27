@@ -1,0 +1,11 @@
+{
+  "name": "ShopOrder QR - WhatsApp Order Link Generator",
+  "short_name": "ShopOrder QR",
+  "description": "Free WhatsApp order link and QR generator for local shops. Available for iOS and Android.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
